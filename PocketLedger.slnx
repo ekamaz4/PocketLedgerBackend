@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="PocketLedger.API/PocketLedger.API.csproj" />
+  <Project Path="PocketLedger.Business/PocketLedger.Business.csproj" />
+  <Project Path="PocketLedger.Data/PocketLedger.Data.csproj" />
+  <Project Path="PocketLedger.Entities/PocketLedger.Entities.csproj" />
+  <Project Path="PocketLedger.Tests/PocketLedger.Tests.csproj" />
+</Solution>
